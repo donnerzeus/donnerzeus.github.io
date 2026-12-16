@@ -1,27 +1,13 @@
 # Barış Delikaya Portfolio
 
-Personal portfolio site built with React and Vite, deployed through GitHub Pages.
+Personal CV and portfolio site for `donnerzeus.github.io`, published as a bilingual static site (`index.html` in English, `tr.html` in Turkish) into `docs/` for GitHub Pages.
 
-## Stack
+## Build
 
-- React 19
-- Vite
-- Framer Motion
-- Lucide React
-
-## Local development
-
-```bash
-npm install
-npm run dev
-```
-
-Recommended Node.js version: `20.19+` or newer.
-
-## Production build
+Requires Node.js 22+.
 
 ```bash
 npm run build
 ```
 
-Vite outputs the static site into `docs/`, which is used for GitHub Pages deployment.
+Copies `index.html`, `tr.html`, and `public/` (including `assets/`, `cv.pdf`, `privacy.html`, `app-ads.txt`, `favicon.svg`, and `share.jpg`) into `docs/`.

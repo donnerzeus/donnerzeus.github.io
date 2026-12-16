@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="tr" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barış Delikaya: backend ve full-stack yazılım geliştirme</title>
+<meta name="description" content="50’den fazla canlı kurumsal site için Laravel, Drupal 7–12 ve .NET sistemleri geliştiriyor; bağımsız web oyunları ve yerel öncelikli uygulamalar yayınlıyorum.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Barış Delikaya: backend ve full-stack yazılım geliştirme">
+<meta property="og:description" content="Laravel, Drupal 7–12, .NET, Azure Entra ID SSO, kurumsal CRM yükseltmeleri ve yayına aldığım web ürünleri.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f3ec">
+<link rel="canonical" href="https://donnerzeus.github.io/tr.html">
+<link rel="alternate" hreflang="en" href="https://donnerzeus.github.io/">
+<link rel="alternate" hreflang="tr" href="https://donnerzeus.github.io/tr.html">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wdth,wght@85..100,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<style>
+:root {
+  --p-bg: #f7f3ec; --p-surface: #ede6da; --p-ink: #2a2622; --p-muted: #665e55;
+  --p-accent: #7a4a2c; --p-accent-ink: #ffffff; --p-action: #7a4a2c; --p-action-ink: #ffffff;
+  --p-inv-bg: #2a2622; --p-inv-surface: #36322e; --p-inv-ink: #f7f3ec; --p-inv-muted: #a29e98;
+  --p-inv-accent: #f7f3ec; --p-inv-accent-ink: #2a2622; --p-inv-action: #f7f3ec; --p-inv-action-ink: #2a2622;
+  --font-display: "IBM Plex Sans", system-ui, sans-serif;
+  --font-text: "IBM Plex Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.025em;
+  --display-tracking-xl: -0.035em;
+  --ly-scale: 0.98;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
+<style>
+  #work .mo-ph__pic > picture, #work .mo-ph__pic > picture > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  #work.is-live .mo-ph__stage > .mo-ph__pic > picture > img { transform: scale(var(--mo-z, 1)); transform-origin: 50% 100%; will-change: transform; }
+  .rows .rows__desc { display: block; margin: 4px 0 0; font-size: var(--t-body); font-weight: 400; color: var(--ink); max-width: 54ch; }
+  @media (min-width: 1024px) {
+    .rows--two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); }
+    .rows--two > li:nth-child(2) { padding-top: 0; }
+  }
+  #engineering .section-head { margin-bottom: var(--s-5); }
+  #engineering .panel { --p-h: 210px; background: var(--bg); border: 1px solid var(--line); margin-bottom: var(--s-5); }
+  #engineering .dg .dg-node, #engineering .dg .dg-line, #engineering .dg .dg-e { transition: none; }
+  #engineering .rows > li { padding-block: 12px; }
+  #projects .section-head { margin-bottom: var(--s-5); }
+  #projects .tile__media { --tile-ratio: 16 / 10; }
+  #projects .projects-repos { margin-top: var(--s-5); }
+  #projects .projects-repos > li { padding-block: 12px; }
+  #projects .projects-repos > li > p { font-size: var(--t-small); line-height: 1.45; margin: 2px 0 0; }
+  #experience .exp-cv { display: block; aspect-ratio: 5 / 4; border: 1px solid var(--line); }
+  #contact .close__media > picture, #contact .close__media > picture > img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    #engineering .section-head, #experience .section-head { margin-bottom: var(--s-4); }
+    #engineering .rows > li, #experience .rows > li { padding-block: 10px; }
+    #engineering .panel { --p-h: 190px; margin-bottom: var(--s-4); }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #engineering { --h: 2; }
+    #engineering .panel { --p-h: 280px; margin-bottom: var(--s-5); }
+    #projects { --h: 2; }
+    #projects .tile__media { --tile-ratio: 4 / 3; }
+    #experience { --h: 2; }
+    #experience .exp-cv { margin-top: var(--s-6); aspect-ratio: 4 / 5; }
+  }
+  @media (max-width: 639px) {
+    #engineering { --hm: 2; }
+    #engineering .section-head { margin-bottom: var(--s-3); }
+    #engineering .panel { --p-h: 230px; margin-bottom: var(--s-3); }
+    #engineering .rows > li { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding-block: 8px; }
+    #engineering .rows .rows__desc { font-size: var(--t-small); line-height: 1.42; }
+    #projects { --hm: 2; }
+    #projects .section-head { margin-bottom: var(--s-3); }
+    #projects .grid { row-gap: var(--s-4); }
+    #projects .tile { gap: var(--s-1); }
+    #projects .tile__media { --tile-ratio: 16 / 10; }
+    #projects .projects-repos > li { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding-block: 8px; }
+    #experience .section-head { margin-bottom: var(--s-3); }
+    #experience .rows > li { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding-block: 8px; }
+    #experience .exp-cv { margin-top: var(--s-4); aspect-ratio: 16 / 9; }
+    #contact .closing__cta { gap: var(--s-4); }
+    #contact .close__media { min-height: 160px; max-height: 220px; }
+  }
+  @media (max-width: 420px) {
+    .nav__bar { gap: 6px; }
+    .nav__logo { font-size: 14px; gap: 5px; }
+    .nav__logo .mark:not(.mark--initial) { width: 16px; height: 16px; }
+    .nav:not(.is-open) .nav__actions .btn { padding-inline: 10px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+<!-- type: service
+     deal: hero split (re-dealt from film: no video exists), palette warm-paper-walnut,
+           type plex (IBM Plex Sans: user requested clean Roboto-style neo-grotesk sans-serif from kit list),
+           radius soft, nav nav-mega, footer footer-columns, close close-photo, rhythm surface-pairs,
+           buttons arrow, mark arc, grounds none
+     moments: photo-chapters in #work (3 full-width shipped product captures)
+-->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">İçeriğe geç</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Barış Delikaya</a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <div class="nav__item"><a class="nav__link" href="#engineering">Sistemler</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="#work">Projeler <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-4">
+              <p class="t-label">Canlı oyunlar</p>
+              <a href="https://donnerzeus.github.io/SecretThreat.github.io/" target="_blank" rel="noopener">Secret Threat<span>Supabase tabanlı sosyal çıkarım oyunu</span></a>
+              <a href="https://donnerzeus.github.io/kizil-gece/" target="_blank" rel="noopener">Kızıl Gece<span>4–12 kişilik çevrimiçi Vampir Köylü</span></a>
+              <a href="https://donnerzeus.github.io/bizbize/" target="_blank" rel="noopener">Bizbize<span>İki kişilik gerçek zamanlı sohbet oyunu</span></a>
+              <a href="https://donnerzeus.github.io/PloxianoSurvivors/" target="_blank" rel="noopener">Ploxiano Survivors<span>Canvas tabanlı hayatta kalma oyunu</span></a>
+            </div>
+            <div class="menu-col span-4">
+              <p class="t-label">Web uygulamaları</p>
+              <a href="https://donnerzeus.github.io/ritim/" target="_blank" rel="noopener">Ritim<span>Yerel öncelikli uyku ve rutin PWA’sı</span></a>
+              <a href="https://donnerzeus.github.io/my-fitness-dude/" target="_blank" rel="noopener">Project Spartan<span>Beslenme ve antrenman takip paneli</span></a>
+              <a href="https://donnerzeus.github.io/emotion-control/" target="_blank" rel="noopener">Döngü Planlayıcı<span>Cihaz içi günlük döngü planlayıcısı</span></a>
+            </div>
+            <div class="menu-col span-4">
+              <p class="t-label">Backend repoları</p>
+              <a href="https://github.com/donnerzeus/EVENTAS" target="_blank" rel="noopener">EVENTAS<span>RBAC ve denetim kayıtlı ekip yönetimi</span></a>
+              <a href="https://github.com/donnerzeus/Jira-Statistic-Tracker" target="_blank" rel="noopener">Jira Analitik Portalı<span>Laravel ile SLA risk takibi ve rapor</span></a>
+              <a href="https://github.com/donnerzeus/CRM-Works" target="_blank" rel="noopener">CRM Works<span>Docker üzerinde SuiteCRM laboratuvarı</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#projects">Arşiv</a></div>
+      <div class="nav__item"><a class="nav__link" href="#experience">Deneyim</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link" href="./index.html" hreflang="en" lang="en">English</a>
+      <a class="btn btn--primary" href="mailto:barisdelikaya2@gmail.com">Bana yaz</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-6">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Yazılım geliştirici · 50+ canlı site</p>
+        <h1 id="hero-h">Backend ve full-stack yazılım</h1>
+        <p class="hero__lead">Kurumsal ekipler için Laravel, Drupal 7–12 ve .NET sistemleri geliştiriyorum; boş zamanlarımda tarayıcı oyunları ve yerel öncelikli uygulamalar yayınlıyorum.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="mailto:barisdelikaya2@gmail.com">Bana yaz<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="./cv.pdf" target="_blank" rel="noopener">Özgeçmişi indir</a>
+        </div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="assets/img/hero-secret-threat.webp" srcset="assets/img/hero-secret-threat-560.webp 560w, assets/img/hero-secret-threat.webp 840w" sizes="(max-width: 639px) 342px, (max-width: 1023px) 724px, 628px" alt="React, TypeScript ve Supabase ile geliştirilen Secret Threat çok oyunculu çıkarım oyunu" width="840" height="960" style="--ly-pos: 50% 42%" fetchpriority="high" data-source="client" data-subject="Secret Threat web oyunu">
+        <div class="ly-float">
+          <div class="ly-float__row"><span>Son yayın</span><span>2026</span></div>
+          <div class="ly-float__title">Secret Threat · React &amp; Supabase</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section ground-surface" id="engineering" aria-labelledby="engineering-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <h2 id="engineering-h">6 kurumsal mühendislik sistemi</h2>
+        <a class="link" href="#experience">Kariyer geçmişini gör</a>
+      </div>
+      <div class="panel">
+        <div class="dg" data-diagram data-dg-still>
+          <script type="application/json">
+            {
+              "layout": "bowtie",
+              "size": "band",
+              "ground": "none",
+              "motion": { "pulse": "none" },
+              "alt": "Azure Entra ID SSO, Drupal 7–12 multisite mimarisi ve SuiteCRM 7.15 sistemlerini Laravel ve .NET servisleri üzerinden MariaDB 11, PostgreSQL ve Docker CI hattına bağlayan mimari diyagram.",
+              "sources": [
+                { "label": "Entra ID SSO", "icon": "azure", "sub": "SAML & OAuth" },
+                { "label": "Drupal 7–12", "icon": "drupal", "sub": "50+ canlı site" },
+                { "label": "SuiteCRM 7.15", "icon": "php", "sub": "PHP 8.4" }
+              ],
+              "core": { "label": "Laravel & .NET", "icon": "laravel" },
+              "targets": [
+                { "label": "MariaDB 11", "icon": "mariadb", "sub": "GET_LOCK kuyruk" },
+                { "label": "PostgreSQL", "icon": "postgres", "sub": "Veri tabanları" },
+                { "label": "Docker & CI", "icon": "docker", "sub": "DDEV & Playwright" }
+              ]
+            }
+          </script>
+        </div>
+      </div>
+      <ul class="rows rows--two">
+        <li>
+          <span class="rows__name">Drupal 7’den 10’a multisite geçişleri<span class="rows__desc">50+ kurumsal siteyi standart tema, çift dilli TR/EN bileşen mimarisi ve config eşitlemesiyle Drupal 10’a taşıdım; sayfa hızını %40 artırdım ve iOS kaydırma hatalarını çözdüm.</span></span>
+          <span class="rows__value">Drupal · DDEV</span>
+        </li>
+        <li>
+          <span class="rows__name">SuiteCRM PHP 8.4 ve MariaDB 11 yükseltmesi<span class="rows__desc">Dört kurumsal CRM ortamını SuiteCRM 7.15 ve PHP 8.4’e yükselttim; 41 sabit bağlantılı PHP dosyasını ortak DB katmanına alıp Entra ID SAML ve giriş takip kancası kurdum.</span></span>
+          <span class="rows__value">PHP 8.4 · SQL</span>
+        </li>
+        <li>
+          <span class="rows__name">Toplu e-posta kilit ve eşzamanlılık güvenliği<span class="rows__desc">Çakışan cron görevleri ve 40 dakikalık büyük ek gönderimlerinden doğan mükerrer kampanya e-postalarını tespit edip MariaDB GET_LOCK korumasıyla uçtan uca çözdüm.</span></span>
+          <span class="rows__value">MariaDB · Ops</span>
+        </li>
+        <li>
+          <span class="rows__name">SSO tabanlı Drupal 10 mesajlaşma modülü<span class="rows__desc">Entra ID SSO, tek kullanımlık imzalı e-posta bağlantıları, login-CSRF koruması, saatlik hız sınırları ve 87 otomatik güvenlik testiyle iki panelli mesajlaşma modülü geliştirdim.</span></span>
+          <span class="rows__value">SSO · Güvenlik</span>
+        </li>
+        <li>
+          <span class="rows__name">Kiosk çağrı koruması ve TLS zincir doğrulaması<span class="rows__desc">35 saniyelik senkron API ve SMS gecikmelerinde oluşan mükerrer kiosk çağrılarını önledim; eski Android WebView cihazları için çapraz imzalı TLS 1.2/1.3 zincirini doğruladım.</span></span>
+          <span class="rows__value">Laravel · TLS</span>
+        </li>
+        <li>
+          <span class="rows__name">Otomatik SEO ve Lighthouse izleme aracı<span class="rows__desc">Arka plan kuyruklarında kırık bağlantı taraması, SEO denetimi ve Lighthouse analizi çalıştıran, geçmiş raporlu ve E2E testli zamanlanmış bir Laravel izleme platformu kurdum.</span></span>
+          <span class="rows__value">Laravel · CI</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="work" data-moment="photo-chapters" aria-labelledby="work-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head">
+        <h2 id="work-h">Yayına aldığım 3 uygulama ve oyun</h2>
+        <p>Tasarlayıp geliştirdiğim, GitHub Pages üzerinde canlı çalışan çok oyunculu oyunlar ve araçlar.</p>
+      </div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><picture><source media="(max-width: 639px)" srcset="assets/img/chapter-kizil-gece-mob.webp"><img src="assets/img/chapter-kizil-gece.webp" alt="Kızıl Gece Vampir Köylü giriş ekranı, kızıl ay çizimi ve oda kurma paneli" width="1440" height="900" loading="lazy" decoding="async" data-source="client" data-subject="Kızıl Gece web oyunu"></picture></figure>
+          <h3>Kızıl Gece çok oyunculu oyun</h3>
+          <p>4–12 oyuncu için mobil öncelikli Vampir Köylü; dokuz kademeli rol, QR ile odaya davet ve Supabase üzerinde maç özeti zaman çizelgesi.</p>
+          <a class="link" href="https://donnerzeus.github.io/kizil-gece/" target="_blank" rel="noopener">Kızıl Gece’yi aç</a>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><picture><source media="(max-width: 639px)" srcset="assets/img/chapter-bizbize-mob.webp"><img src="assets/img/chapter-bizbize.webp" alt="Bizbize iki kişilik sohbet oyununda oyun modu kartları" width="1440" height="900" loading="lazy" decoding="async" data-source="client" data-subject="Bizbize web oyunu"></picture></figure>
+          <h3>Bizbize sohbet oyunu</h3>
+          <p>TypeScript ile geliştirilen sekiz modlu iki kişilik gerçek zamanlı sohbet oyunu; ortak oda kodu ve anlık kart açılımı.</p>
+          <a class="link" href="https://donnerzeus.github.io/bizbize/" target="_blank" rel="noopener">Bizbize’yi aç</a>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><picture><source media="(max-width: 639px)" srcset="assets/img/chapter-ritim-mob.webp"><img src="assets/img/chapter-ritim.webp" alt="Ritim yerel öncelikli uyku ve rutin uygulamasında 21:15 ekran kapanış sayacı ve günlük kontrol listesi" width="1440" height="900" loading="lazy" decoding="async" data-source="client" data-subject="Ritim PWA"></picture></figure>
+          <h3>Ritim uyku ve rutin uygulaması</h3>
+          <p>Günlük kontroller, takvim aktarımı ve 14 günlük ritim raporuyla veriyi yalnızca cihazda tutan uyku ve rutin PWA’sı.</p>
+          <a class="link" href="https://donnerzeus.github.io/ritim/" target="_blank" rel="noopener">Ritim’i aç</a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div>
+          <h2 id="projects-h">7 uygulama, oyun ve backend reposu</h2>
+          <p>GitHub Pages üzerindeki canlı web uygulamalarım ve backend repolarım.</p>
+        </div>
+        <a class="link" href="https://github.com/donnerzeus?tab=repositories" target="_blank" rel="noopener">Tüm repoları gör</a>
+      </div>
+      <div class="grid">
+        <a class="tile span-4" href="https://donnerzeus.github.io/my-fitness-dude/" target="_blank" rel="noopener">
+          <div class="tile__media">
+            <img src="assets/img/card-spartan.webp" srcset="assets/img/card-spartan-420.webp 420w, assets/img/card-spartan.webp 800w" sizes="(max-width: 639px) 165px, (max-width: 1023px) 340px, 560px" alt="Project Spartan oruç sayacı ve günlük antrenman hedefleri ekranı" width="800" height="600" loading="lazy" decoding="async" data-source="client" data-subject="Project Spartan fitness uygulaması">
+          </div>
+          <div class="tile__head"><h3>Project Spartan fitness yazılımı</h3><span class="tile__price muted">React · TS</span></div>
+          <p>React ve TypeScript ile oruç sayacı, beslenme hedefleri ve antrenman geçmişi.</p>
+        </a>
+        <a class="tile span-4" href="https://donnerzeus.github.io/PloxianoSurvivors/" target="_blank" rel="noopener">
+          <div class="tile__media">
+            <img src="assets/img/card-ploxiano.webp" srcset="assets/img/card-ploxiano-420.webp 420w, assets/img/card-ploxiano.webp 800w" sizes="(max-width: 639px) 165px, (max-width: 1023px) 340px, 560px" alt="Ploxiano Survivors altı karakterli seçim ekranı ve istatistik çubukları" width="800" height="600" loading="lazy" decoding="async" data-source="client" data-subject="Ploxiano Survivors tarayıcı oyunu">
+          </div>
+          <div class="tile__head"><h3>Ploxiano 6 sınıflı hayatta kalma oyunu</h3><span class="tile__price muted">Canvas · TS</span></div>
+          <p>Altı sınıf, geliştirme döngüleri ve dokunmatik kontrollerle HTML5 Canvas oyunu.</p>
+        </a>
+        <a class="tile span-4" href="https://donnerzeus.github.io/emotion-control/" target="_blank" rel="noopener">
+          <div class="tile__media">
+            <img src="assets/img/card-dongu.webp" srcset="assets/img/card-dongu-420.webp 420w, assets/img/card-dongu.webp 800w" sizes="(max-width: 639px) 342px, (max-width: 1023px) 672px, 560px" alt="Döngü Planlayıcı günlük yönlendirme kartları ve 32 günlük ay haritası" width="800" height="600" loading="lazy" decoding="async" data-source="client" data-subject="Döngü Planlayıcı PWA">
+          </div>
+          <div class="tile__head"><h3>Döngü 32 günlük döngü planlayıcı</h3><span class="tile__price muted">Yerel PWA</span></div>
+          <p>Buluta veri göndermeyen, evre farkındalığı ve günlük plan notları sunan PWA.</p>
+        </a>
+      </div>
+      <ul class="rows rows--two projects-repos" aria-label="Backend ve platform repoları">
+        <li>
+          <a class="rows__name link" href="https://github.com/donnerzeus/EVENTAS" target="_blank" rel="noopener">EVENTAS operasyon monoreposu</a>
+          <span class="rows__value">Vue 3 · Fastify</span>
+          <p>Eski Django personel uygulamasının Fastify API, RBAC durum geçişleri ve Firestore ile yeniden yazımı.</p>
+        </li>
+        <li>
+          <a class="rows__name link" href="https://github.com/donnerzeus/Jira-Statistic-Tracker" target="_blank" rel="noopener">Jira Analitik Portalı</a>
+          <span class="rows__value">Laravel 11 · PHP</span>
+          <p>Jira Service Management ve yazılım ekipleri için SLA risk uyarıları ve yönetici raporları sunan Laravel paneli.</p>
+        </li>
+        <li>
+          <a class="rows__name link" href="https://github.com/donnerzeus/CRM-Works" target="_blank" rel="noopener">CRM Works laboratuvarı</a>
+          <span class="rows__value">SuiteCRM · Docker</span>
+          <p>SugarCRM vardefs, logic hook, metadata ve özel modül mimarisini denemek için Dockerize SuiteCRM 7.15 ortamı.</p>
+        </li>
+        <li>
+          <a class="rows__name link" href="https://github.com/donnerzeus/OpsPilot" target="_blank" rel="noopener">OpsPilot iş orkestratörü</a>
+          <span class="rows__value">Yerel · SLA</span>
+          <p>Jira sprint işleri, destek talepleri ve aylık kapasite planlamasını tek akışta birleştiren yerel öncelikli tasarım.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="experience-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <h2 id="experience-h">Mühendislik deneyimi ve özgeçmiş</h2>
+        <a class="link" href="./cv.pdf" target="_blank" rel="noopener">Özgeçmiş PDF’ini aç</a>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6">
+          <ul class="rows">
+            <li>
+              <span class="rows__name">Sabancı Üniversitesi<span class="rows__desc">Yazılım Geliştirme Uzmanı: 50+ Drupal sitesi, 3 büyük yenileme (%40 hız artışı), Entra ID SSO, SuiteCRM.</span></span>
+              <span class="rows__value">2023–Günümüz</span>
+            </li>
+            <li>
+              <span class="rows__name">Login ERP Yazılım<span class="rows__desc">Veritabanı Stajyeri: mantıksal ve fiziksel şema tasarımı, sunucu optimizasyonu ve yedekleme.</span></span>
+              <span class="rows__value">Şub–May 2022</span>
+            </li>
+            <li>
+              <span class="rows__name">Sakıp Sabancı Müzesi<span class="rows__desc">Veritabanı Yönetimi Stajyeri: eski veritabanı kurtarma, normalizasyon ve Drupal yönetimi.</span></span>
+              <span class="rows__value">2017–2018</span>
+            </li>
+            <li>
+              <span class="rows__name">Selçuk Üniversitesi<span class="rows__desc">Bilgisayar Mühendisliği Lisans · Google Çevik Proje Yönetimi &amp; Boğaziçi Enst. sertifikaları.</span></span>
+              <span class="rows__value">2019–2023</span>
+            </li>
+          </ul>
+        </div>
+        <div class="span-6 start-7">
+          <a class="frame frame--photo m-zoom exp-cv" href="./cv.pdf" target="_blank" rel="noopener" aria-label="Özgeçmiş PDF belgesini aç">
+            <img class="frame__img" src="assets/img/experience-cv.webp" srcset="assets/img/experience-cv-560.webp 560w, assets/img/experience-cv.webp 900w" sizes="(max-width: 639px) 342px, (max-width: 1023px) 724px, 628px" alt="Barış Delikaya özgeçmişinin özet, teknik yetkinlikler ve temel katkıları gösteren ilk sayfası" width="900" height="720" loading="lazy" decoding="async" data-source="client" data-subject="Barış Delikaya özgeçmiş PDF">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div>
+          <h2 id="close-h">Birlikte bir backend projesi yapalım</h2>
+          <p class="t-lead">Tam zamanlı mühendislik rolleri, Drupal geçişleri ve Laravel veya SSO entegrasyonları için ulaşabilirsin.</p>
+        </div>
+        <a class="btn btn--primary" href="mailto:barisdelikaya2@gmail.com">Bana yaz<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media">
+        <picture>
+          <source media="(max-width: 639px)" srcset="assets/img/close-blueprint-mob.webp">
+          <img src="assets/img/close-blueprint.webp" alt="Mimari planlar, pirinç pusula ve mühür üzerinde yanan bakır masa lambası" width="1280" height="480" loading="lazy" decoding="async" data-source="client" data-subject="Masa başı plan çizimi">
+        </picture>
+      </div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Barış Delikaya</a>
+          <p class="footer__lede">Backend sistemleri, web uygulamaları ve tarayıcı oyunları geliştiriyorum.</p>
+        </div>
+        <div class="span-2 start-7 footer__col">
+          <h3>Projeler</h3>
+          <ul>
+            <li><a href="https://donnerzeus.github.io/SecretThreat.github.io/" target="_blank" rel="noopener">Secret Threat</a></li>
+            <li><a href="https://donnerzeus.github.io/kizil-gece/" target="_blank" rel="noopener">Kızıl Gece</a></li>
+            <li><a href="https://donnerzeus.github.io/ritim/" target="_blank" rel="noopener">Ritim</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Profil</h3>
+          <ul>
+            <li><a href="#engineering">Kurumsal sistemler</a></li>
+            <li><a href="#work">Canlı ürünler</a></li>
+            <li><a href="#experience">Deneyim</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Bağlantılar</h3>
+          <ul>
+            <li><a href="./cv.pdf" target="_blank" rel="noopener">Özgeçmiş PDF</a></li>
+            <li><a href="https://github.com/donnerzeus" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="./index.html" hreflang="en" lang="en">English</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Barış Delikaya &nbsp; <a href="./privacy.html">Gizlilik</a> &nbsp; Ürün adları ve logolar ilgili sahiplerinin ticari markalarıdır.</span>
+        <div class="socials">
+          <a href="https://github.com/donnerzeus" target="_blank" rel="noopener" aria-label="GitHub"><img class="ic ic-20 ic-ink" src="assets/icons/github.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+          <a href="https://www.linkedin.com/in/barisdelikaya" target="_blank" rel="noopener" aria-label="LinkedIn"><img class="ic ic-20" src="assets/icons/linkedin.svg" alt="" width="20" height="20" loading="lazy" decoding="async"></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/diagrams/mount.js"></script>
+</body>
+</html>
